@@ -31,7 +31,6 @@ points = [
   "[MDRepo.org](https://mdrepo.org): Initiated Elm rewrite of React user interface; updated Django backend and file processing.",
   "[face](https://github.com/TravisWheelerLab/face): Python extension written in Rust (maturin) for processing FAISS hits.",
   "Smaller Rust tools for the lab, including [stk2fasta](https://github.com/TravisWheelerLab/stk2fasta) (split Stockholm alignments into FASTA) and [seqr](https://github.com/kyclark/seqr) (a FASTA/FASTQ toolkit).",
-  "Co-author of *Alternatively Spliced Dual-Coding Regions Contribute to the Human Gene Regulatory Program* (2026).",
   "Created weekly meetings to teach coding best practices and testing to students and junior developers.",
 ]
 
